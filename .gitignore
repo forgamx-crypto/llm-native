@@ -1,0 +1,25 @@
+# Release assets (distributed via GitHub Releases, excluded from git)
+release-assets/
+build/
+*.exe
+*.o
+
+# Model weights & HuggingFace downloads (never commit weights)
+*.asmbin
+*.gguf
+*.safetensors
+*.ckpt
+*.bin
+hf/
+
+# User chat history, memory, and local RAG docs
+history/
+memory/
+rag-docs/*
+!rag-docs/.gitkeep
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
